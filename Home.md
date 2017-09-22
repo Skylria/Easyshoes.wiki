@@ -1,7 +1,9 @@
 # Histórico de atividades 
 
 Atividade    |  Realizada      |  Testada       | Entregue
----------------------------------------------------------------
+***
+
+
 1. CRUD      |  Bruna          |Milena+Jeslaine |(22/09/2017)  
 
 ***
